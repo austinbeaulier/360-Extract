@@ -1,0 +1,7 @@
+opencv-python>=4.8
+numpy>=1.24
+piexif>=1.1.3
+
+# Mask360 AI person-segmentation (optional). Installs torch (CPU build pulled
+# automatically). For GPU speed, install a CUDA torch build first, then this.
+ultralytics>=8.1
